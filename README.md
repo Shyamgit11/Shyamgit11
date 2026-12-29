@@ -1,0 +1,22 @@
+# Hi, I'm Shyam Awasthi
+
+First-year BSc (Hons) Computer Science with Software Development student at the University of Liverpool, Bengaluru. I build software and research markets, and I'm most interested in where AI meets finance.
+
+[Website](https://shyamgit11.github.io) · [LinkedIn](https://www.linkedin.com/in/shyam-awasthi-872181227) · [Email](mailto:shyamawasthi111@gmail.com)
+
+## Projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [FINVEST AI](https://github.com/Shyamgit11/FINVEST) | Portfolio and company research on a simulated market. Backtests its own VaR model and checks each figure in an AI answer against its source. | FastAPI, React, TypeScript, PostgreSQL |
+| [FinPilot](https://github.com/Shyamgit11/finpilotfintech) | Personal finance dashboard for Indian households, with a SIP calculator and investment simulator. | React, Tailwind, Supabase |
+| [Sentiment Analysis](https://github.com/Shyamgit11/Sentiment-Analysis) | Compares three recurrent networks with a TF-IDF baseline. The networks only matched the baseline on macro-F1. | TensorFlow/Keras, Streamlit |
+
+These three were built with AI-assisted development.
+
+## Also
+
+- President of the Artificial Intelligence & Data Science Club, Liverpool Guild of Students, Bengaluru
+- Co-founder and CTO of ProtoNest, a student community for emerging technology
+- Made games as [GameStreet](https://gamestreetinc.itch.io/) from Class 7, for over five years
+- Author of [The Rules Are Being Rewritten](https://www.amazon.in/dp/B0HJFLPRBQ), on AI, careers and money for young Indians
