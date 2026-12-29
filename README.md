@@ -12,7 +12,7 @@ First-year BSc (Hons) Computer Science with Software Development student at the 
 | [FinPilot](https://github.com/Shyamgit11/finpilotfintech) | Personal finance dashboard for Indian households, with a SIP calculator and investment simulator. | React, Tailwind, Supabase |
 | [Sentiment Analysis](https://github.com/Shyamgit11/Sentiment-Analysis) | Compares three recurrent networks with a TF-IDF baseline. The networks only matched the baseline on macro-F1. | TensorFlow/Keras, Streamlit |
 
-These three were built with AI-assisted development.
+I built these three projects and used AI for assistance.
 
 ## Also
 
