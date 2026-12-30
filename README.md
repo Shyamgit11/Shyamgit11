@@ -12,8 +12,9 @@ First-year BSc (Hons) Computer Science with Software Development student at the 
 | [FinPilot](https://github.com/Shyamgit11/finpilotfintech) | Personal finance dashboard for Indian households, with a SIP calculator and investment simulator. | React, Tailwind, Supabase |
 | [Sentiment Analysis](https://github.com/Shyamgit11/Sentiment-Analysis) | Compares three recurrent networks with a TF-IDF baseline. The networks only matched the baseline on macro-F1. | TensorFlow/Keras, Streamlit |
 | [Monsoon Moto](https://github.com/Shyamgit11/Monsoon-moto) | Endless 3D bike racing game. [Play it in your browser](https://shyamgit11.github.io/Monsoon-moto/). | Three.js, GLSL, Capacitor |
+| [Project Eclipse](https://github.com/Shyamgit11/project-eclipse) | Open-world mystery game set in one city district. [Play it on a computer](https://shyamgit11.github.io/project-eclipse/). | TypeScript, React, Three.js, Rapier |
 
-I built these four projects and used AI for assistance.
+I built these five projects and used AI for assistance.
 
 ## Also
 
