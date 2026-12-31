@@ -15,8 +15,6 @@ First-year BSc (Hons) Computer Science with Software Development student at the 
 | [Monsoon Moto](https://github.com/Shyamgit11/Monsoon-moto) | Endless 3D bike racing game. [Play it in your browser](https://shyamgit11.github.io/Monsoon-moto/). | Three.js, GLSL, Capacitor |
 | [Project Eclipse](https://github.com/Shyamgit11/project-eclipse) | Open-world mystery game set in one city district. [Play it on a computer](https://shyamgit11.github.io/project-eclipse/). | TypeScript, React, Three.js, Rapier |
 
-I built these six projects and used AI for assistance.
-
 ## Also
 
 - President of the Artificial Intelligence & Data Science Club, Liverpool Guild of Students, Bengaluru
